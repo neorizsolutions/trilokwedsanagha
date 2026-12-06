@@ -9,25 +9,21 @@ html {
   body {
     @apply bg-cream text-gray-800 font-sans selection:bg-gold-light selection:text-maroon-dark;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
     @apply font-serif text-maroon;
   }
 }
 
-/* Custom scrollbar for an elegant feel */
+/* Hide side scrollbar while preserving scroll */
+html,
+body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 ::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: #fdfbf7; 
-}
-::-webkit-scrollbar-thumb {
-  background: #d4af37; 
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #aa8c2c; 
+  display: none;
 }
 
 /* Keep the supplied portraits stable and comfortably framed. */

@@ -53,7 +53,7 @@ const GalleryGrid = () => {
               initial="hidden"
               animate="show"
               exit={{ opacity: 0, scale: 0.8, transition: { duration: 0.5 } }}
-              className="relative group overflow-hidden rounded-2xl aspect-4/5 shadow-lg hover:shadow-2xl transition-all duration-700 cursor-pointer"
+              className="relative group overflow-hidden rounded-2xl aspect-[4/5] bg-cream-dark border border-gold/25 ring-1 ring-inset ring-white/20 shadow-lg hover:shadow-2xl transition-all duration-700 cursor-pointer"
               onClick={() => setIndex(i)}
             >
               <img
@@ -62,7 +62,7 @@ const GalleryGrid = () => {
                 loading="lazy"
                 className="w-full h-full object-cover transition-transform duration-[1.5s] group-hover:scale-110 ease-out"
               />
-              <div className="absolute inset-0 bg-maroon/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center backdrop-blur-[2px]">
+              <div className="absolute inset-0 bg-gradient-to-t from-maroon-dark/55 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-center justify-center">
                 <div className="w-14 h-14 bg-white/20 backdrop-blur-md border border-white/40 rounded-full opacity-0 group-hover:opacity-100 transform scale-50 group-hover:scale-100 transition-all duration-700 delay-100 flex items-center justify-center shadow-[0_0_20px_rgba(255,255,255,0.3)]">
                   <svg className="w-6 h-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7" />

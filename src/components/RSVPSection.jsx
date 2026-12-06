@@ -43,7 +43,10 @@ const RSVPSection = () => {
             viewport={{ once: true, margin: "-50px" }}
             transition={{ duration: 1.2, ease: "easeOut" }}
           >
-            <h1 className="font-serif text-4xl sm:text-5xl text-maroon mb-4">Confirm Your Presence</h1>
+            <p className="text-gold-dark tracking-[0.25em] uppercase text-xs sm:text-sm font-medium mb-3">
+              Kindly Respond
+            </p>
+            <h2 className="font-serif text-4xl sm:text-5xl text-maroon mb-4">Confirm Your Presence</h2>
             <div className="flex items-center justify-center space-x-4 mb-6">
               <div className="h-px bg-gold w-16 sm:w-24"></div>
               <div className="w-3 h-3 rotate-45 bg-gold"></div>
@@ -77,7 +80,7 @@ const RSVPSection = () => {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     rows="3"
-                    className="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-transparent transition-all resize-none text-gray-700"
+                    className="w-full px-4 py-3 bg-cream/40 border border-gold/30 rounded-xl focus:outline-none focus:ring-2 focus:ring-gold/50 focus:border-transparent transition-all resize-none text-gray-800"
                     placeholder="Leave a message for the couple (optional)"
                   ></textarea>
                 </div>
@@ -103,10 +106,6 @@ const RSVPSection = () => {
                     <FaRegFrown />
                   </motion.button>
                 </div>
-                
-                <p className="text-xs text-gray-400 mt-4 flex items-center justify-center gap-1">
-                  <FaWhatsapp /> Powered by WhatsApp
-                </p>
               </motion.div>
             ) : (
               <motion.div

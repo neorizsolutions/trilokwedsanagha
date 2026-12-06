@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { weddingData } from '../data/weddingData';
 import { useAudio } from '../context/useAudio';
+import { MandalaWatermark, LotusDivider } from './HinduMotifs';
 
 const IntroScreen = ({ isOpened, setIsOpened }) => {
   const { playAudio } = useAudio();
@@ -21,31 +22,41 @@ const IntroScreen = ({ isOpened, setIsOpened }) => {
       {!isOpened && (
         <motion.div
           initial={{ opacity: 1, scale: 1 }}
-          exit={{ opacity: 0, scale: 1.1 }}
-          transition={{ duration: 1.2, ease: "easeInOut" }}
-          className="fixed inset-0 z-100 flex flex-col items-center justify-center bg-maroon text-cream overflow-hidden"
+          exit={{ opacity: 0, scale: 1.04 }}
+          transition={{ duration: 0.75, ease: 'easeInOut' }}
+          className="fixed inset-0 z-100 flex flex-col items-center justify-center bg-cream text-maroon overflow-hidden px-4"
         >
-          {/* Subtle floral/mandala pattern background (using CSS radial gradients as a placeholder) */}
-          <div className="absolute inset-0 opacity-10 pointer-events-none" style={{
-            backgroundImage: `radial-gradient(circle at center, var(--color-secondary) 2px, transparent 3px)`,
-            backgroundSize: `40px 40px`
-          }}></div>
-          
+          {/* Subtle Mandala / Lotus watermark */}
+          <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+            <MandalaWatermark className="w-[460px] h-[460px] sm:w-[620px] sm:h-[620px] text-gold opacity-[0.14]" />
+          </div>
+
+          {/* Ornamental inner hairline frame */}
+          <div className="absolute inset-4 sm:inset-8 border border-gold/40 rounded-2xl pointer-events-none"></div>
+
           <motion.div
-            initial={{ opacity: 0, y: 30 }}
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.5, duration: 1 }}
+            transition={{ delay: 0.25, duration: 0.85, ease: 'easeOut' }}
             className="relative z-10 text-center px-4 max-w-2xl"
           >
-            <p className="text-gold tracking-[0.3em] uppercase text-sm sm:text-base mb-6 font-medium">
-              {guestName ? `Dear ${guestName}, You're Invited ❤️` : "You're Invited"}
+            <p className="text-gold-dark text-lg sm:text-xl font-serif mb-2 tracking-wider">
+              ॐ · Shubhamastu
             </p>
-            
-            <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl text-cream mb-4 drop-shadow-lg">
-              {weddingData.couple.groom} <span className="text-gold italic text-4xl sm:text-6xl">&</span> {weddingData.couple.bride}
+
+            <p className="text-gold-dark tracking-[0.25em] sm:tracking-[0.3em] uppercase text-xs sm:text-base mb-5 font-medium">
+              {guestName ? `Dear ${guestName}, You're Invited` : "You're Invited"}
+            </p>
+
+            <h1 className="font-serif text-5xl sm:text-7xl md:text-8xl text-maroon mb-4 drop-shadow-sm leading-tight">
+              {weddingData.couple.groom}{' '}
+              <span className="text-gold-dark italic text-4xl sm:text-6xl">&amp;</span>{' '}
+              {weddingData.couple.bride}
             </h1>
-            
-            <p className="text-gold/80 italic font-serif text-xl sm:text-2xl mb-12">
+
+            <LotusDivider className="my-6" />
+
+            <p className="text-maroon/80 italic font-serif text-lg sm:text-2xl mb-10">
               To celebrate our wedding reception
             </p>
 
@@ -53,7 +64,7 @@ const IntroScreen = ({ isOpened, setIsOpened }) => {
               onClick={handleOpen}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="px-8 py-4 bg-gold text-maroon-dark font-semibold tracking-widest uppercase text-sm sm:text-base rounded-sm shadow-[0_0_15px_rgba(212,175,55,0.4)] hover:shadow-[0_0_25px_rgba(212,175,55,0.6)] transition-all duration-300"
+              className="px-8 py-4 bg-maroon text-cream font-semibold tracking-widest uppercase text-sm sm:text-base rounded-sm border border-gold/40 shadow-[0_10px_25px_rgba(128,0,0,0.22)] hover:bg-maroon-dark hover:shadow-[0_14px_30px_rgba(128,0,0,0.3)] transition-all duration-300"
             >
               Open Invitation
             </motion.button>
