@@ -9,7 +9,7 @@ export const AudioProvider = ({ children }) => {
 
   useEffect(() => {
     // Initialize audio element
-    audioRef.current = new Audio('/music/wedding.mp3');
+    audioRef.current = new Audio('/music/trilok-anagha.mp3');
     audioRef.current.loop = true;
 
     // Cleanup on unmount
@@ -49,3 +49,4 @@ export const AudioProvider = ({ children }) => {
     </AudioContext.Provider>
   );
 };
+
