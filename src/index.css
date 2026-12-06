@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-gray-800 font-sans selection:bg-gold-light selection:text-maroon-dark;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-maroon;
+  }
+}
+
+/* Custom scrollbar for an elegant feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfbf7; 
+}
+::-webkit-scrollbar-thumb {
+  background: #d4af37; 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aa8c2c; 
+}
+
+/* Keep the supplied portraits stable and comfortably framed. */
+#gallery img { object-position: 50% 55%; }
+#events img { object-position: 50% 55%; }
+@media(max-width: 480px){button,a[role="button"]{min-height:44px}html{scroll-padding-top:85px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
