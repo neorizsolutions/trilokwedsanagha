@@ -4,7 +4,7 @@ export const weddingData = {
     "groom": "Trilok",
     "bride": "Anagha",
     "groomFullName": "Trilok",
-    "brideFullName": "Anagha Sudarsanan"
+    "brideFullName": "Anagha"
   },
   "date": "2027-01-27T16:00:00+05:30",
   "dateText": "27 JANUARY 2027",
