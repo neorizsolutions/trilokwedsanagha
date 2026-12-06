@@ -45,15 +45,6 @@ export default function StoryTimeline() {
           </div>
         </div>
 
-        <div className="bg-white/85 border border-gold/25 rounded-2xl p-6 sm:p-7 shadow-sm max-w-2xl mx-auto mb-10">
-          <p className="text-gold-dark tracking-[0.2em] uppercase text-xs sm:text-sm font-medium mb-2">
-            Sharing our love and happiness with
-          </p>
-          <p className="font-serif text-2xl sm:text-3xl text-maroon">
-            Ronal Eldridge, Lobilona &amp; Rajeev
-          </p>
-        </div>
-
         <p className="text-base sm:text-lg text-gray-700 leading-relaxed max-w-2xl mx-auto">
           Following our wedding ceremony at Chottanikkara Devi Temple on 24th January 2027.
         </p>

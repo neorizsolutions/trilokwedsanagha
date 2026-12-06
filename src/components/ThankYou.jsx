@@ -37,9 +37,18 @@ const ThankYou = () => {
             Thank you for being part <br className="hidden sm:block" /> of our special day
           </h2>
 
-          <p className="text-gold-light/90 font-serif italic text-lg sm:text-xl tracking-wide mb-4">
+          <p className="text-gold-light/90 font-serif italic text-lg sm:text-xl tracking-wide mb-5">
             Mangalam Bhavatu
           </p>
+
+          <div className="mb-6">
+            <p className="text-gold-light/85 tracking-[0.2em] uppercase text-xs sm:text-sm mb-1.5">
+              Sharing our love and happiness with
+            </p>
+            <p className="font-serif text-xl sm:text-2xl text-cream drop-shadow">
+              Ronal Eldridge, Lobilona &amp; Rajeev
+            </p>
+          </div>
 
           <div className="flex items-center justify-center space-x-4 mt-2">
             <div className="h-px bg-gold/60 w-20 sm:w-32"></div>
