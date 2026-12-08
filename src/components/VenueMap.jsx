@@ -63,7 +63,6 @@ const VenueMap = () => {
         >
           <FaMapMarkerAlt aria-hidden="true" /> Open in Google Maps
         </a>
-        <p className="text-sm text-gray-600 mt-3">If the map is unavailable, use the button above for directions.</p>
       </div>
     </div>
   );
