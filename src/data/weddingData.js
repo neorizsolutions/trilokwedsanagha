@@ -45,13 +45,12 @@ export const weddingData = {
       "time": "4:00 PM – 8:00 PM",
       "venue": "Samudhra Hall, Bhatt Road, Kozhikode",
       "description": "We are delighted to invite you to celebrate our wedding reception. Your presence and blessings would mean the world to us.",
-      "image": "/images/couple/2.webp"
+      "image": "/images/couple/1.webp"
     }
   ],
   "gallery": [
-    "/images/couple/1.webp",
-    "/images/couple/2.webp",
-    "/images/couple/3.webp",
-    "/images/couple/4.webp"
+    "/images/couple/garden.webp",
+    "/images/couple/courtyard.webp",
+    "/images/couple/portrait.webp"
   ]
 };
