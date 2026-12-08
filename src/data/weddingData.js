@@ -49,8 +49,8 @@ export const weddingData = {
     }
   ],
   "gallery": [
-    "/images/couple/garden.webp",
-    "/images/couple/courtyard.webp",
+    "/images/couple/2.webp",
+    "/images/couple/walking.webp",
     "/images/couple/portrait.webp"
   ]
 };
