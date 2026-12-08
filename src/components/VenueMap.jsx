@@ -48,12 +48,23 @@ const VenueMap = () => {
             style={{ border: 0 }}
             allowFullScreen=""
             loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
+            referrerPolicy="strict-origin-when-cross-origin"
             title={`${weddingData.venue.name} Location`}
             className="w-full h-full"
           ></iframe>
         </div>
       </motion.div>
+      <div className="text-center mt-6">
+        <a
+          href={weddingData.venue.directionsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-gold px-6 py-3 text-maroon bg-white hover:bg-cream transition-colors"
+        >
+          <FaMapMarkerAlt aria-hidden="true" /> Open in Google Maps
+        </a>
+        <p className="text-sm text-gray-600 mt-3">If the map is unavailable, use the button above for directions.</p>
+      </div>
     </div>
   );
 };

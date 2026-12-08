@@ -20,7 +20,7 @@ export const weddingData = {
   "venue": {
     "name": "Samudhra Hall",
     "address": "Bhatt Road, Kozhikode",
-    "mapUrl": "https://www.google.com/maps?q=7QQ5%2B5P3%20Samudra%20Hall%20Bhatt%20Road%20Kozhikode&output=embed",
+    "mapUrl": "https://www.google.com/maps/embed?origin=mfe&pb=!1m2!2m1!1s7QQ5%2B5P3+Samudra+Hall+Bhatt+Road+Kozhikode",
     "directionsUrl": "https://maps.google.com?q=7QQ5+5P3%20Samudra%20Hall,%20Bhatt%20Road,%20Kozhikode&ftid=0x3ba65f9d11108331:0xe11d021cf1473e3b"
   },
   "contact": {
